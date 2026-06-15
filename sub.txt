@@ -1,0 +1,10 @@
+portal
+www
+app
+clients
+clientes
+ha
+api
+blog
+news
+admin
